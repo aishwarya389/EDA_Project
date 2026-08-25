@@ -1,0 +1,36 @@
+1)Objective
+The objective of this project is to analyze the Titanic dataset and identify patterns using statistical methods and visualizations.
+
+2)Dataset
+   Titanic Passenger Dataset
+
+3)Tools Used
+      -Python
+      -Pandas
+      -NumPy
+      -Matplotlib
+      -Seaborn
+
+4)Steps Performed
+    1.Loaded the dataset.
+    2.Checked missing values.
+    3.Cleaned missing data.
+    4.Generated descriptive statistics.
+    5.Created graphs.
+    6.Found correlations.
+    7.Drew conclusions.
+
+5)Visualizations
+     - Survival Count
+     -Gender-wise Survival
+     -Age Distribution
+     -Correlation Heatmap
+
+6)Key Insights
+    -Female passengers had a higher survival rate.
+    -First-class passengers survived more often.
+    -Age showed only a weak relationship with survival.
+    -Fare and passenger class influenced survival.
+
+7)Conclusion
+    Exploratory Data Analysis helps understand datasets before building machine learning models. It identifies trends, relationships, and useful information for decision-making.
